@@ -15,7 +15,7 @@
 
 # Index
 
-- [Home](Home.md)
+- [Home](Home)
 
-- [Usage](Usage.md)
+- [Usage](Usage)
 
