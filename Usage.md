@@ -20,17 +20,17 @@
 
 - To ignore case use the -i/--case-insensitive option.
 
-  - ifind -i <dir> <search>
+  - ifind -i \<dir\> \<search\>
 
 - You can user regex as search using the -r/--regex option.
 
-  - ifind -r <dir> <search>    # search is a regex pattern
+  - ifind -r \<dir\> \<search\>    # search is a regex pattern
 
 - If you need to know, for all files, the number of matching lines use -n/--lnumber:
 
-  - ifind -n <dir> <search>
+  - ifind -n \<dir\> \<search\>
 
 - Lastly you can get a full output (file : line-number : line) similar to grep -Fr one with -l/--print-lines option:
 
-  - ifind -l <dir> <search>
+  - ifind -l \<dir\> \<search\>
 
