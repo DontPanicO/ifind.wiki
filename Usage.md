@@ -14,7 +14,7 @@
 
 - Basic usage is:
 
-  - ifind <dir> <search>
+  - ifind \<dir\> \<search\>
 
 - Where dir is a directory and search, by default, is a string. The tool will scan the directory recursively.
 
