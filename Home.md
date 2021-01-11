@@ -15,7 +15,7 @@
 
 # Index
 
-- [Home](wiki/Home)
+- [Home|Home]
 
-- [Usage](wiki/Usage)
+- [Usage|Usage]
 
